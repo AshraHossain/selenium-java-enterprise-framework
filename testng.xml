@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Enterprise Suite" parallel="false" thread-count="1">
+  <listeners>
+    <listener class-name="framework.listeners.TestListener"/>
+  </listeners>
+
+  <test name="Smoke UI Tests">
+    <classes>
+      <class name="tests.smoke.LoginTest"/>
+    </classes>
+  </test>
+
+  <test name="Regression UI Tests">
+    <classes>
+      <class name="tests.regression.InventoryTest"/>
+      <class name="tests.regression.CartCheckoutTest"/>
+    </classes>
+  </test>
+
+  <test name="API Tests">
+    <classes>
+      <class name="tests.api.UsersApiTest"/>
+    </classes>
+  </test>
+</suite>
